@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear Curso</title>
+  <link rel="stylesheet" href="../estilos/diseñoCURSO.css">
+  <script>
+    function toggleEnlace() {
+      const modalidad = document.getElementById("modalidad").value;
+      const enlace = document.getElementById("enlace");
+
+      if (modalidad === "Virtual") {
+        enlace.disabled = false;
+        enlace.required = true;
+      } else {
+        enlace.disabled = true;
+        enlace.required = false;
+        enlace.value = ""; 
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="header">
+    <img src="../logo_ers.png" alt="Logo de la empresa">
+    <h3>ERS ENTRENAMIENTO Y CAPACITACIÓN - CAJAMARCA S.A.C</h3>
+  </div>
+
+  <div class="formulario">
+    <h2>Crear Nuevo Curso</h2>
+    <form action="../conexiones/guardar.php" method="POST">
+
+      <label for="instructor">Instructor:</label>
+      <input list="lista-instructores" id="instructor" name="instructor" required>
+      <datalist id="lista-instructores">
+        <option value="Jorge Ortiz">
+        <option value="Luisa Narro">
+        <option value="Manuel Correa">
+        <option value="Oswaldo Quiroga">
+        <option value="Edwin Diaz">
+        <option value="Antonio De la Rosa">
+        <option value="Jorge Panta">
+        <option value="Claudia Alvarez">
+      </datalist>
+
+      <label for="curso">Nombre del curso:</label>
+      <input list="lista-cursos" id="curso" name="curso" required>
+      <datalist id="lista-cursos">
+        <option value="Reporte de Incidentes">
+        <option value="Liderazgo y motivación. Seguridad basada en el Comportamiento">
+        <option value="Respuesta a Emergencias por áreas específicas">
+        <option value="Mapa de Riesgos. Riesgos psicosociales">
+        <option value="Significado y uso de código de señales y colores">
+        <option value="Auditoría, Fiscalización e Inspección de Seguridad">
+        <option value="Primeros Auxilios">
+        <option value="Prevención y Protección Contra Incendios">
+        <option value="Comité de Seguridad y Salud Ocupacional">
+        <option value="Estándares y procedimiento escrito de trabajo seguro por actividades">
+        <option value="Higiene Ocupacional">
+        <option value="Manejo defensivo y/o transporte de personal">
+        <option value="Seguridad en la oficina y ergonomía">
+        <option value="Riesgos Eléctricos">
+        <option value="Prevención de accidente por desprendimiento de rocas">
+        <option value="Prevención de accidente por gaseamiento">
+        <option value="El uso de equipo de protección personal (EPP)">
+        <option value="IPERC">
+      </datalist>
+
+      <label for="modalidad">Modalidad:</label>
+      <select id="modalidad" name="modalidad" required onchange="toggleEnlace()">
+        <option value="">Seleccione</option>
+        <option value="Presencial">Presencial</option>
+        <option value="Virtual">Virtual</option>
+      </select>
+
+      <label for="enlace">Enlace de la reunión:</label>
+      <input type="url" id="enlace" name="enlace" placeholder="https://meet.google.com/xxx-xxxx-xxx" disabled>
+
+      <label for="dia">Fecha del curso:</label>
+      <input type="date" id="dia" name="dia" required>
+
+      <label for="hora_inicio">Hora de inicio:</label>
+      <input type="time" id="hora_inicio" name="hora_inicio" required>
+
+      <label for="hora_fin">Hora de fin:</label>
+      <input type="time" id="hora_fin" name="hora_fin" required>
+
+      <label for="proyecto">Proyecto:</label>
+      <input type="text" id="proyecto" name="proyecto" required>
+
+      <label for="capacidad">Capacidad:</label>
+      <input type="number" id="capacidad" name="capacidad" min="1" required>
+
+      <label for="aula">Aula:</label>
+      <input type="text" id="aula" name="aula" required>
+
+      <div class="botones">
+        <button type="submit">Guardar</button>
+        <button type="button" onclick="window.history.back();">Atrás</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

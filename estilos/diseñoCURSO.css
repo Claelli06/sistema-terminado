@@ -1,0 +1,108 @@
+.header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-color: #2a1b9b;
+  color: white;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.header img {
+  height: 60px;
+  margin-right: 20px;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* --- Fondo general --- */
+body {
+  background-color: #e6f2ff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 100px; 
+}
+
+.formulario {
+  width: 90%;
+  max-width: 500px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.formulario h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2a1b9b;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* --- Inputs y selects con mismo tamaño --- */
+input[type="text"],
+input[type="url"],
+input[list],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+  background-color: #fff;
+  appearance: none; 
+  height: 45px;  /* 🔹 todos con la misma altura */
+}
+
+input:focus,
+select:focus {
+  border-color: #2a1b9b;
+  outline: none;
+  box-shadow: 0 0 5px rgba(42, 27, 155, 0.3);
+}
+
+/* --- Botones --- */
+.botones {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.botones button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+  background-color: #2a1b9b;
+  transition: background-color 0.3s;
+}
+
+.botones button:hover {
+  background-color: #1e147a;
+}

@@ -1,0 +1,100 @@
+/* Fondo y fuente general */
+body {
+  background-color: #e6f2ff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 100px;
+}
+
+/* Header */
+.header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-color: #2a1b9b;
+  color: white;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.header img {
+  height: 60px;
+  margin-right: 20px;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* Cuadro del formulario */
+.formulario {
+  width: 90%;
+  max-width: 500px;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  margin: 0 auto;
+}
+
+/* Título */
+.formulario h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2a1b9b;
+}
+
+/* Etiquetas */
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Campos */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+/* Botones */
+.botones {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.botones button,
+.formulario input[type="submit"] {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+  background-color: #2a1b9b;
+  transition: background-color 0.3s;
+}
+
+.botones button:hover,
+.formulario input[type="submit"]:hover {
+  background-color: #1a0d80;
+}

@@ -1,0 +1,28 @@
+<!-- login.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Iniciar sesión</title> 
+  <link rel="stylesheet" href="../estilos/diseñoU.css">
+</head>
+<body>
+  <div class="header">
+    <img src="../logo_ers.png" alt="Logo de la empresa">
+    <h3>ERS ENTRENAMIENTO Y CAPACITACIÓN - CAJAMARCA S.A.C.</h3>
+  </div>
+  
+  <div class="cuadro">
+    <h2>Bienvenida</h2>
+    <form action="../conexiones/usuario_inicio.php" method="post">
+      <label for="usuario">Usuario:</label>
+      <input type="text" id="usuario" name="usuario" required>
+
+      <label for="contrasena">Contraseña:</label>
+      <input type="password" id="contrasena" name="contrasena" required>
+
+      <input type="submit" value="open">
+    </form>
+  </div>
+</body>
+</html>
